@@ -207,7 +207,7 @@ from email.mime.text import MIMEText
 from threading import Timer
 log=''
 
-# crie um email de teste e configure na sua conta toda a autenticação em dois fatores.
+#2. crie um email de teste e configure na sua conta toda a autenticação em dois fatores.
 EMAIL_ORIGEM = 'testmail@gmail.com'
 EMAIL_DESTINO = 'testmail@gmail.com'
 SENHA_EMAIL = '1q2w3e!Q@W#E'
